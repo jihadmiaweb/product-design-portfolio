@@ -1,11 +1,11 @@
-
+import Hider from "@/Hider"
 
 function App() {
 
 
   return (
     <>
-
+      <Hider />
     </>
   )
 }
