@@ -1,5 +1,5 @@
 import App from "@/App"
-import { Home } from "lucide-react"
+
 import { createBrowserRouter } from "react-router-dom"
 
 const router = createBrowserRouter([{
@@ -7,10 +7,10 @@ const router = createBrowserRouter([{
     path: '/',
     Component: App,
     children: [
-        {
-            index: true,
-            Component: Home
-        },
+        // {
+        //     index: true,
+        //     Component: Home
+        // },
         // {
         //     path: "/post/:slug",
         //     Component: ,

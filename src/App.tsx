@@ -1,3 +1,4 @@
+import Footer from "@/Foter"
 import Hider from "@/Hider"
 
 function App() {
@@ -6,6 +7,7 @@ function App() {
   return (
     <>
       <Hider />
+      <Footer />
     </>
   )
 }
