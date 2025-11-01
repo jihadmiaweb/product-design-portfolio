@@ -23,15 +23,15 @@ function Footer() {
 
                 {/* Right Side: Social Icons */}
                 <div className="flex gap-4 text-lg">
-                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="hover:text-white">
+                    <Link to="https://github.com/jihadmiaweb" target="_blank" rel="noopener noreferrer" className="hover:text-white">
                         <FaGithub />
-                    </a>
-                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="hover:text-white">
+                    </Link>
+                    <Link to="/https://linkedin.com" target="_blank" rel="noopener noreferrer" className="hover:text-white">
                         <FaLinkedin />
-                    </a>
-                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="hover:text-white">
+                    </Link>
+                    <Link to="/https://twitter.com" target="_blank" rel="noopener noreferrer" className="hover:text-white">
                         <FaTwitter />
-                    </a>
+                    </Link>
                 </div>
             </div>
         </footer>

@@ -2,6 +2,9 @@ import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Link, Outlet, useLocation } from "react-router-dom";
 import { FaLinkedinIn, FaInstagram, FaFacebookF, FaTwitter } from "react-icons/fa";
+import { ModeToggle } from "@/components/mode-toggle";
+
+
 
 // --- Data Array ---
 const navLinks = [
@@ -15,7 +18,7 @@ const navLinks = [
 
 // --- Component for Social Icons ---
 const SocialIcons = () => (
-    <div className="flex gap-4 items-center">
+    <div className="flex rounded-full gap-4 items-center">
         <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter" className="text-gray-600 hover:text-sky-500 transition duration-200">
             <FaTwitter size={20} />
         </a>
@@ -28,6 +31,7 @@ const SocialIcons = () => (
         <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="text-gray-600 hover:text-blue-600 transition duration-200">
             <FaFacebookF size={20} />
         </a>
+        <ModeToggle />
     </div>
 );
 
@@ -135,6 +139,7 @@ function Hider() {
                     {/* Social Icons separator and styling */}
                     <div className="mt-6 border-t pt-6 border-gray-200">
                         <SocialIcons />
+
                     </div>
                 </div>
             </div>
